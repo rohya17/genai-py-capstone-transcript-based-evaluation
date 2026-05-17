@@ -1,0 +1,33 @@
+1. .env + config.json & run template.py
+
+
+🔹 utils/config_loader.py
+→ load .env + config.json
+
+🔹 utils/data_loader.py
+→ load transcripts
+
+🔹 utils/llm_loader.py
+→ initialize LLM (OpenAI/Gemini)
+
+🔹 src/components/classification.py
+🔹 src/pipeline/pipeline.py
+
+🔹 src/components/router.py
+🔹 src/components/evaluation.py
+🔹 src/pipeline/pipeline.py
+
+
+🔹 src/components/reporting.py
+🔹 src/pipeline/pipeline.py
+
+🔹 src/utils/helpers.py
+🔹 main.py
+
+🔹 src/components/reporting.py
+🔹 src/pipeline/pipeline.py
+
+====== Serving app on loacalhost ======
+🔹 create src/pipeline/inference.py (same as main.py only deference is takes df and returns df after processing)
+🔹 create app.py (creates and runs Application using fastapi and make it available to use on port)
+🔹 to run app from terminal : uvicorn app:app --reload
